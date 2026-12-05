@@ -1,6 +1,6 @@
 {
   "edgeos": {
-    "version": "2.2.4",
+    "version": "2.2.5",
     "local_location": "/custom_components/edgeos/__init__.py",
     "remote_location": "https://raw.githubusercontent.com/alvinchen1/ha-edgeos/master/custom_components/edgeos/__init__.py",
     "visit_repo": "https://github.com/alvinchen1/ha-edgeos",

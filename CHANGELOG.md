@@ -4,6 +4,10 @@ This fork continues the integration originally created by
 [@elad-bar](https://github.com/elad-bar). Historical issue and pull request
 links below refer to the original project.
 
+## 2.2.5
+
+- Use Home Assistant's `DeviceInfo` attributes instead of deprecated mapping-style access.
+
 ## 2.2.4
 
 - Remove the deprecated Home Assistant config-flow connection class.
