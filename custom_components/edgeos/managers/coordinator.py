@@ -411,7 +411,7 @@ class Coordinator(DataUpdateCoordinator):
 
         if entity_description.device_type != DeviceTypes.SYSTEM:
             system_device_info = self._system_processor.get_device_info()
-            system_identifiers = system_device_info.get("identifiers")
+            system_identifiers = system_device_info.identifiers
             if system_identifiers:
                 system_device_id = dr.async_get_device_id_by_identifier(
                     self.hass,
@@ -420,7 +420,7 @@ class Coordinator(DataUpdateCoordinator):
                 )
 
                 if system_device_id is not None:
-                    device_info["via_device_id"] = system_device_id
+                    device_info.via_device_id = system_device_id
 
         return device_info
 
@@ -468,7 +468,7 @@ class Coordinator(DataUpdateCoordinator):
         else:
             device_info = self._system_processor.get_device_info()
 
-        identifiers = device_info.get("identifiers")
+        identifiers = device_info.identifiers
 
         return identifiers
 
@@ -947,7 +947,7 @@ class Coordinator(DataUpdateCoordinator):
 
                 _LOGGER.debug(f"Refreshing {device_type_item} {key}: {device_info}")
 
-                device_info_identifier = device_info.get("identifiers")
+                device_info_identifier = device_info.identifiers
                 device_data = device_registry.async_get_device(
                     identifiers=device_info_identifier
                 )
