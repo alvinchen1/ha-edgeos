@@ -4,6 +4,10 @@ This fork continues the integration originally created by
 [@elad-bar](https://github.com/elad-bar). Historical issue and pull request
 links below refer to the original project.
 
+## 2.2.4
+
+- Remove the deprecated Home Assistant config-flow connection class.
+
 ## 2.2.2
 
 - Send URL-based firmware upgrade requests as form data, as expected by EdgeOS.
